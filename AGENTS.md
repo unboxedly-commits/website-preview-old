@@ -22,3 +22,6 @@ If no, create a "For tomorrows session.md" file, keep updating the same file eve
 # UI Design Rules
 - No visual mockups or wireframes for websites in the UI unless explicitly asked for it. Keep it simple and text-based where appropriate.
 - When building websites, visual first: do not ask questions textually or via UI prompts to make design choices; instead, build the options directly into the code so the user can see them live on their screen before choosing.
+
+# Context Management & Anti-Drift
+- Every 30 minutes, pause and output a clean summary of what has been accomplished and what the next immediate steps are. Ensure you review task artifacts to avoid drifting off track.
